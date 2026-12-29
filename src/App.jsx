@@ -1,3 +1,5 @@
+import MyButton from './MyButton'
+
 function App(){
   
   return (
@@ -9,6 +11,7 @@ function App(){
     <div id="Chacha">
       <h1 id="child3">I am number 1 of chacha</h1>
     </div>
+    <MyButton/>
     </>
 
   )
