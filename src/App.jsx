@@ -3,16 +3,16 @@ import MyButton from './MyButton'
 function App(){
   
   return (
-    <>
-    <div id='dad'>
-      <h1 id="child1">I am Number 1 of dad</h1>
-      <h2 id="child2">I am Number 2 of dad</h2>
+   <div>
+    <h1>My Website</h1>
+    <h2>Login your account</h2>
+    <MyButton text="Login" color="blue"/>
+    <h2>Don't have an account?</h2>
+    <MyButton text="Signup" color="green"/>
+    <h2>Forgot your password?</h2>
+    <MyButton text="Reset Password" color="red"/>
+
     </div>
-    <div id="Chacha">
-      <h1 id="child3">I am number 1 of chacha</h1>
-    </div>
-    <MyButton/>
-    </>
 
   )
 }
