@@ -1,5 +1,15 @@
 function MyButton (props){
-    return <button style={{background:props.color,color :"white",padding:"10px 20px",border:"none",borderRadius:"5px"}}>{props.text}</button>
+    return < button onClick={props.onClick} 
+    style={{
+        background:props.color,
+        color :"#333333",
+        padding:"8px 16px",
+        fontSize:"14px",
+        width:"auto",
+        display:"inline-block",
+        margin:"5px",
+        cursor:"pointer",
+        border:"none",borderRadius:"5px"}}>{props.text}</button>
 }
 
 
