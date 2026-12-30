@@ -1,4 +1,5 @@
-import MyButton from './MyButton'
+import MyButton from './components/MyButton'
+import Counter from './components/Counter' 
 
 function App(){
   
@@ -10,9 +11,14 @@ function App(){
     <h2>Don't have an account?</h2>
     <MyButton text="Signup" color="green"/>
     <h2>Forgot your password?</h2>
-    <MyButton text="Reset Password" color="red"/>
+    <MyButton text="Reset Password" color="purple"/>
 
+    <hr />
+    <h2>Day 3 Counter</h2>
+    
+    <Counter/>
     </div>
+
 
   )
 }
