@@ -1,3 +1,14 @@
+.title { 
+  text-align: center;
+  font-size: 35px;
+  color: #000;
+  margin-bottom: 20px;
+}
+.Container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
 .card{
   background: #fff;
   color: #000;
