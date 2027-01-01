@@ -7,14 +7,27 @@ import React ,{ useState } from 'react'
 
 function Card(props){
   const [ followed , setFollowed ] = useState(false)
+  const [ count , setCount ] = useState(99)
+  const handleFollow = () => {
+    if(followed==false){
+      setFollowed(true)
+      setCount(count+1)
+    }
+    else{
+      setFollowed(false)
+      setCount(count-1)
+    }
+  }
   
   return (
     <div className='card'>
       <img src={props.img} alt="Profile" />
       <h1>{props.name}</h1>
       <p>{props.work}</p>
-      <button onClick={()=> setFollowed(!followed)}>{followed ? 'Unfollow' : 'Follow'}</button>
-
+      <button onClick={handleFollow}>
+        {followed ? 'Unfollow' : 'Follow'}
+      </button>
+      <p>Followers: {count}</p>
     </div>
 
   )
